@@ -1,0 +1,16 @@
+{
+  "device": "cardputer-adv",
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "update": {
+    "manifest_url": "https://raw.githubusercontent.com/moggo8152-ux/-/main/manifest.json",
+    "interval_sec": 300,
+    "raw_base": "https://raw.githubusercontent.com/moggo8152-ux/-/main/"
+  },
+  "ui": {
+    "brightness": 80,
+    "theme": "dark"
+  }
+}
